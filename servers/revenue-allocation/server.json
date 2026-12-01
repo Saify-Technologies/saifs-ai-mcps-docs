@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.saifs/revenue-allocation",
+  "title": "Revenue Recognition: ASC 606",
+  "description": "Allocate transaction price by standalone selling price under ASC 606, IFRS 15 and Ind AS 115.",
+  "version": "1.0.0",
+  "websiteUrl": "https://saifs.ai",
+  "repository": {
+    "url": "https://github.com/Saify-Technologies/saifs-ai-mcps-docs",
+    "source": "github",
+    "subfolder": "servers/revenue-allocation"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://revenue-allocation-mcp.saifs.ai/mcp"
+    }
+  ]
+}

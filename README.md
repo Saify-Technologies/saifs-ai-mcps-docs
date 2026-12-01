@@ -31,6 +31,10 @@ under the DNS-verified `ai.saifs` namespace.
 | [Statistical Process Control & Anomaly Alerts](servers/process-control) | `ai.saifs/process-control` | Monitor metric streams with control charts and alert only on statistically real drift. |
 | [Dynamic Pricing & Overbooking](servers/revenue-optimization) | `ai.saifs/revenue-optimization` | Set prices, protection levels and overbooking limits from demand and remaining capacity. |
 | [Optimization Solver (LP / MIP Scheduling)](servers/optimization-solver) | `ai.saifs/optimization-solver` | Solve production, blending, transport and scheduling problems with LP and MIP. |
+| [ASC 842 Lease Accounting: IFRS 16 & Ind AS 116 Schedules](servers/asc-842-lease-accounting) | `ai.saifs/asc-842-lease-accounting` | Lease liability, right-of-use asset, schedules and journals under ASC 842, IFRS 16 and Ind AS 116. |
+| [Revenue Recognition: ASC 606](servers/revenue-allocation) | `ai.saifs/revenue-allocation` | Allocate transaction price by standalone selling price under ASC 606, IFRS 15 and Ind AS 115. |
+| [Order Credit Hold Decision: Release, Part-Release or Hold](servers/credit-hold) | `ai.saifs/credit-hold` | Recommend release, part-release or hold, with the reason and amount safe to ship. |
+| [Stock Count & Inventory Variance Checker](servers/stock-count) | `ai.saifs/stock-count` | Plan cycle counts, explain shortages and estimate shrinkage so book stock stays true. |
 
 ## Quick start
 

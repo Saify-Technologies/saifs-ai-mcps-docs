@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.saifs/credit-hold",
+  "title": "Order Credit Hold Decision: Release, Part-Release or Hold",
+  "description": "Recommend release, part-release or hold, with the reason and amount safe to ship.",
+  "version": "1.0.0",
+  "websiteUrl": "https://saifs.ai",
+  "repository": {
+    "url": "https://github.com/Saify-Technologies/saifs-ai-mcps-docs",
+    "source": "github",
+    "subfolder": "servers/credit-hold"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://credit-hold-mcp.saifs.ai/mcp"
+    }
+  ]
+}

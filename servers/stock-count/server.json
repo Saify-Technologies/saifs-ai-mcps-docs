@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.saifs/stock-count",
+  "title": "Stock Count & Inventory Variance Checker",
+  "description": "Plan cycle counts, explain shortages and estimate shrinkage so book stock stays true.",
+  "version": "1.0.0",
+  "websiteUrl": "https://saifs.ai",
+  "repository": {
+    "url": "https://github.com/Saify-Technologies/saifs-ai-mcps-docs",
+    "source": "github",
+    "subfolder": "servers/stock-count"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stock-count-mcp.saifs.ai/mcp"
+    }
+  ]
+}
