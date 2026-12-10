@@ -35,6 +35,7 @@ under the DNS-verified `ai.saifs` namespace.
 | [Revenue Recognition: ASC 606](servers/revenue-allocation) | `ai.saifs/revenue-allocation` | Allocate transaction price by standalone selling price under ASC 606, IFRS 15 and Ind AS 115. |
 | [Order Credit Hold Decision: Release, Part-Release or Hold](servers/credit-hold) | `ai.saifs/credit-hold` | Recommend release, part-release or hold, with the reason and amount safe to ship. |
 | [Stock Count & Inventory Variance Checker](servers/stock-count) | `ai.saifs/stock-count` | Plan cycle counts, explain shortages and estimate shrinkage so book stock stays true. |
+| [Customer LTV & CLV Calculator](servers/customer-lifetime-value) | `ai.saifs/customer-lifetime-value` | Predict what each customer is worth: P(alive), horizon and lifetime CLV, customer equity, retention curves and LTV:CAC. |
 
 ## Quick start
 

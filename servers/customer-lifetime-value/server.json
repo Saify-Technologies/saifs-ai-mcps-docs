@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.saifs/customer-lifetime-value",
+  "title": "Customer LTV & CLV Calculator",
+  "description": "Predict what each customer is worth: P(alive), horizon and lifetime CLV, customer equity, retention curves and LTV:CAC.",
+  "version": "1.0.0",
+  "websiteUrl": "https://saifs.ai",
+  "repository": {
+    "url": "https://github.com/Saify-Technologies/saifs-ai-mcps-docs",
+    "source": "github",
+    "subfolder": "servers/customer-lifetime-value"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://customer-lifetime-value-mcp.saifs.ai/mcp"
+    }
+  ]
+}
