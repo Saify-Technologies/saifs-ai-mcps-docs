@@ -3,7 +3,7 @@
   "name": "ai.saifs/asc-842-lease-accounting",
   "title": "ASC 842 Lease Accounting: IFRS 16 & Ind AS 116 Schedules",
   "description": "Lease liability, right-of-use asset, schedules and journals under ASC 842, IFRS 16 and Ind AS 116.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://saifs.ai",
   "repository": {
     "url": "https://github.com/Saify-Technologies/saifs-ai-mcps-docs",
@@ -13,7 +13,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://asc-842-lease-accounting-mcp.saifs.ai/mcp"
+      "url": "https://lease-accounting-mcp.saifs.ai/mcp"
     }
   ]
 }
